@@ -1,0 +1,40 @@
+# Python / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp*/
+
+# Local data, model outputs, submissions, and logs
+data/
+outputs/
+submissions/
+logs/
+tmp/
+*.zip
+*.npy
+*.npz
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Local tools and downloaded binaries
+tools/
+
+# Local automation / browser artifacts
+.claude/
+.playwright-cli/
+
+# Keep only public-safe documentation in this repository.
+# The historical docs folder contains cloud hosts, temporary OSS commands,
+# Tianchi page snapshots, and private run logs that should not be published.
+docs/*
+!docs/CSIG_IAD_课程设计报告_20260703.md
+!docs/CSIG_IAD_Aboard_Final_Handoff_20260703.md
+!docs/CSIG_IAD_课程设计信息表_20260703.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
